@@ -1,0 +1,7 @@
+{% extends 'base.html' %}
+{% block title %}Generated question feedback · Smart Job Seekers{% endblock %}
+{% block content %}
+<section class="report-head"><div class="eyebrow">TEMPORARY AI COACHING · NOT SAVED</div><h1>{{ role }} practice feedback</h1><p class="muted">{{ question }}</p><div class="score-badge"><strong>{{ ai_review.score }}</strong><span>/ 100 · AI estimate</span></div></section>
+<section class="report-panel suggestions"><p><b>What went well:</b> {{ ai_review.what_went_well }}</p>{% if ai_review.improve %}<h2>Ways to improve</h2><ul>{% for item in ai_review.improve %}<li>{{ item }}</li>{% endfor %}</ul>{% endif %}{% if ai_review.missed_ideas %}<h2>Ideas to consider</h2><ul>{% for item in ai_review.missed_ideas %}<li>{{ item }}</li>{% endfor %}</ul>{% endif %}<p><b>Try next:</b> {{ ai_review.next_try }}</p><p class="muted">This is AI coaching, not a hiring decision or an assessment of readiness.</p></section>
+<a class="button" href="{{ url_for('interview.index', role=role) }}">Back to interview practice <span>→</span></a>
+{% endblock %}

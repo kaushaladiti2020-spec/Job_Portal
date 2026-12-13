@@ -1,0 +1,962 @@
+[
+  {
+    "role": "Web Developer",
+    "type": "Technical",
+    "difficulty": "Easy",
+    "question": "Explain semantic HTML and accessibility and when you would use it.",
+    "model_answer": "Semantic elements communicate structure, while accessible names and keyboard support make controls usable beyond visual input. I would choose elements such as nav, main, and button, label each input, and verify focus order and keyboard operation. I would inspect the accessibility tree and test a keyboard-only path.",
+    "keywords": "HTML, UI/UX Design, accessibility, keyboard"
+  },
+  {
+    "role": "Web Developer",
+    "type": "Technical",
+    "difficulty": "Easy",
+    "question": "Walk through a practical Web Developer example where you would apply semantic HTML and accessibility.",
+    "model_answer": "Semantic elements communicate structure, while accessible names and keyboard support make controls usable beyond visual input. I would choose elements such as nav, main, and button, label each input, and verify focus order and keyboard operation. I would inspect the accessibility tree and test a keyboard-only path.",
+    "keywords": "HTML, UI/UX Design, accessibility, keyboard"
+  },
+  {
+    "role": "Web Developer",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Explain responsive CSS layouts and when you would use it.",
+    "model_answer": "Responsive layouts adapt to available space instead of relying on one fixed screen size. I would use flexible grids, relative sizing, and a small set of breakpoints based on where content stops fitting. I would check representative narrow and wide viewports and ensure there is no horizontal overflow.",
+    "keywords": "CSS, responsive design, breakpoints"
+  },
+  {
+    "role": "Web Developer",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Walk through a practical Web Developer example where you would apply responsive CSS layouts.",
+    "model_answer": "Responsive layouts adapt to available space instead of relying on one fixed screen size. I would use flexible grids, relative sizing, and a small set of breakpoints based on where content stops fitting. I would check representative narrow and wide viewports and ensure there is no horizontal overflow.",
+    "keywords": "CSS, responsive design, breakpoints"
+  },
+  {
+    "role": "Web Developer",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Explain JavaScript asynchronous work and when you would use it.",
+    "model_answer": "Promises and async/await let a page handle network work without blocking interaction. I would show a loading state, await the request, handle failures, and guard against stale responses. I would test slow, successful, empty, and failed requests.",
+    "keywords": "JavaScript, async, API, error handling"
+  },
+  {
+    "role": "Web Developer",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Walk through a practical Web Developer example where you would apply JavaScript asynchronous work.",
+    "model_answer": "Promises and async/await let a page handle network work without blocking interaction. I would show a loading state, await the request, handle failures, and guard against stale responses. I would test slow, successful, empty, and failed requests.",
+    "keywords": "JavaScript, async, API, error handling"
+  },
+  {
+    "role": "Web Developer",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Explain React component state and when you would use it.",
+    "model_answer": "State represents data that changes and causes the relevant component view to update. I would keep state near the components that need it and pass values and event handlers through clear props. I would test the initial state, user changes, and rerender behavior.",
+    "keywords": "React, JavaScript, state, components"
+  },
+  {
+    "role": "Web Developer",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Walk through a practical Web Developer example where you would apply React component state.",
+    "model_answer": "State represents data that changes and causes the relevant component view to update. I would keep state near the components that need it and pass values and event handlers through clear props. I would test the initial state, user changes, and rerender behavior.",
+    "keywords": "React, JavaScript, state, components"
+  },
+  {
+    "role": "Web Developer",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Explain REST API integration and when you would use it.",
+    "model_answer": "A REST API uses predictable resources and HTTP methods, with status codes that describe outcomes. I would define the request and response shape, validate inputs on the server, and handle client-visible errors. I would check success and failure status codes with a small set of API tests.",
+    "keywords": "REST API, JavaScript, HTTP, validation"
+  },
+  {
+    "role": "Web Developer",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Walk through a practical Web Developer example where you would apply REST API integration.",
+    "model_answer": "A REST API uses predictable resources and HTTP methods, with status codes that describe outcomes. I would define the request and response shape, validate inputs on the server, and handle client-visible errors. I would check success and failure status codes with a small set of API tests.",
+    "keywords": "REST API, JavaScript, HTTP, validation"
+  },
+  {
+    "role": "Web Developer",
+    "type": "HR",
+    "difficulty": "Medium",
+    "question": "Tell me about a difficult problem you solved that relates to this role.",
+    "model_answer": "I would briefly explain the situation and goal, describe how I isolated the cause, and show why I chose that solution. I would finish with the outcome and what I would improve next time.",
+    "keywords": "HTML, situation, goal, cause, solution, outcome"
+  },
+  {
+    "role": "Web Developer",
+    "type": "HR",
+    "difficulty": "Medium",
+    "question": "How do you handle a disagreement with a teammate about an approach?",
+    "model_answer": "I would first make sure I understand the other person's concern, then compare both approaches against user needs, risks, and evidence. I would agree on a small way to validate the choice and document the decision.",
+    "keywords": "HTML, listening, evidence, trade-offs, teamwork, decision"
+  },
+  {
+    "role": "Web Developer",
+    "type": "HR",
+    "difficulty": "Easy",
+    "question": "How do you prioritize when several requests arrive at once?",
+    "model_answer": "I clarify deadlines, impact, dependencies, and effort with the people involved. I make the order visible, communicate what will wait, and revisit it if new information changes the risk.",
+    "keywords": "HTML, impact, deadline, dependencies, communication, prioritization"
+  },
+  {
+    "role": "Web Developer",
+    "type": "HR",
+    "difficulty": "Medium",
+    "question": "Tell me about a time you had to learn a new tool or skill.",
+    "model_answer": "I identify the task I need to complete, study the official basics, and build a small example before applying it to real work. I ask for feedback, test the result, and write down what I learned for the team.",
+    "keywords": "HTML, learning, practice, feedback, testing, documentation"
+  },
+  {
+    "role": "Web Developer",
+    "type": "HR",
+    "difficulty": "Easy",
+    "question": "Why are you interested in this role?",
+    "model_answer": "I enjoy solving practical problems in this area and can point to projects where I used relevant tools. This role interests me because I can contribute, learn from a team, and keep improving how the work serves its users.",
+    "keywords": "HTML, motivation, relevant skills, projects, teamwork, users"
+  },
+  {
+    "role": "Python Developer",
+    "type": "Technical",
+    "difficulty": "Easy",
+    "question": "Explain Python lists, dictionaries, and sets and when you would use it.",
+    "model_answer": "Lists preserve order, dictionaries map keys to values, and sets efficiently test membership. I would choose the structure that matches access patterns, such as a dictionary for repeated lookups. I would test empty and duplicate inputs and consider time complexity as data grows.",
+    "keywords": "Python, data structures, dictionary, set"
+  },
+  {
+    "role": "Python Developer",
+    "type": "Technical",
+    "difficulty": "Easy",
+    "question": "Walk through a practical Python Developer example where you would apply Python lists, dictionaries, and sets.",
+    "model_answer": "Lists preserve order, dictionaries map keys to values, and sets efficiently test membership. I would choose the structure that matches access patterns, such as a dictionary for repeated lookups. I would test empty and duplicate inputs and consider time complexity as data grows.",
+    "keywords": "Python, data structures, dictionary, set"
+  },
+  {
+    "role": "Python Developer",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Explain Flask route and request validation and when you would use it.",
+    "model_answer": "A Flask route maps an HTTP request to a function, and untrusted input should be validated before use. I would parse only expected fields, check type and size, and return a clear client error for invalid values. I would test valid input, missing fields, malformed values, and boundary sizes.",
+    "keywords": "Python, Flask, validation, HTTP"
+  },
+  {
+    "role": "Python Developer",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Walk through a practical Python Developer example where you would apply Flask route and request validation.",
+    "model_answer": "A Flask route maps an HTTP request to a function, and untrusted input should be validated before use. I would parse only expected fields, check type and size, and return a clear client error for invalid values. I would test valid input, missing fields, malformed values, and boundary sizes.",
+    "keywords": "Python, Flask, validation, HTTP"
+  },
+  {
+    "role": "Python Developer",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Explain Python exception handling and when you would use it.",
+    "model_answer": "Exceptions should be caught at the boundary where the application can recover or explain the failure. I would catch specific exceptions, log useful context without exposing secrets, and show a friendly message to the user. I would exercise both the expected path and the failure path in tests.",
+    "keywords": "Python, exceptions, logging, testing"
+  },
+  {
+    "role": "Python Developer",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Walk through a practical Python Developer example where you would apply Python exception handling.",
+    "model_answer": "Exceptions should be caught at the boundary where the application can recover or explain the failure. I would catch specific exceptions, log useful context without exposing secrets, and show a friendly message to the user. I would exercise both the expected path and the failure path in tests.",
+    "keywords": "Python, exceptions, logging, testing"
+  },
+  {
+    "role": "Python Developer",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Explain SQL queries from an application and when you would use it.",
+    "model_answer": "Parameterized queries separate values from SQL syntax and prevent user input from changing a query. I would use the ORM or bound parameters, select only needed rows, and apply ownership conditions to private records. I would test normal results and attempts to read a different user's row.",
+    "keywords": "Python, SQL, database, security"
+  },
+  {
+    "role": "Python Developer",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Walk through a practical Python Developer example where you would apply SQL queries from an application.",
+    "model_answer": "Parameterized queries separate values from SQL syntax and prevent user input from changing a query. I would use the ORM or bound parameters, select only needed rows, and apply ownership conditions to private records. I would test normal results and attempts to read a different user's row.",
+    "keywords": "Python, SQL, database, security"
+  },
+  {
+    "role": "Python Developer",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Explain pytest unit tests and when you would use it.",
+    "model_answer": "A unit test checks one behavior with controlled inputs and a clear expected result. I would isolate external state with fixtures and test success, invalid input, and edge cases. I would run the focused test first, then the complete suite.",
+    "keywords": "Python, Pytest, testing, fixtures"
+  },
+  {
+    "role": "Python Developer",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Walk through a practical Python Developer example where you would apply pytest unit tests.",
+    "model_answer": "A unit test checks one behavior with controlled inputs and a clear expected result. I would isolate external state with fixtures and test success, invalid input, and edge cases. I would run the focused test first, then the complete suite.",
+    "keywords": "Python, Pytest, testing, fixtures"
+  },
+  {
+    "role": "Python Developer",
+    "type": "HR",
+    "difficulty": "Medium",
+    "question": "Tell me about a difficult problem you solved that relates to this role.",
+    "model_answer": "I would briefly explain the situation and goal, describe how I isolated the cause, and show why I chose that solution. I would finish with the outcome and what I would improve next time.",
+    "keywords": "Python, situation, goal, cause, solution, outcome"
+  },
+  {
+    "role": "Python Developer",
+    "type": "HR",
+    "difficulty": "Medium",
+    "question": "How do you handle a disagreement with a teammate about an approach?",
+    "model_answer": "I would first make sure I understand the other person's concern, then compare both approaches against user needs, risks, and evidence. I would agree on a small way to validate the choice and document the decision.",
+    "keywords": "Python, listening, evidence, trade-offs, teamwork, decision"
+  },
+  {
+    "role": "Python Developer",
+    "type": "HR",
+    "difficulty": "Easy",
+    "question": "How do you prioritize when several requests arrive at once?",
+    "model_answer": "I clarify deadlines, impact, dependencies, and effort with the people involved. I make the order visible, communicate what will wait, and revisit it if new information changes the risk.",
+    "keywords": "Python, impact, deadline, dependencies, communication, prioritization"
+  },
+  {
+    "role": "Python Developer",
+    "type": "HR",
+    "difficulty": "Medium",
+    "question": "Tell me about a time you had to learn a new tool or skill.",
+    "model_answer": "I identify the task I need to complete, study the official basics, and build a small example before applying it to real work. I ask for feedback, test the result, and write down what I learned for the team.",
+    "keywords": "Python, learning, practice, feedback, testing, documentation"
+  },
+  {
+    "role": "Python Developer",
+    "type": "HR",
+    "difficulty": "Easy",
+    "question": "Why are you interested in this role?",
+    "model_answer": "I enjoy solving practical problems in this area and can point to projects where I used relevant tools. This role interests me because I can contribute, learn from a team, and keep improving how the work serves its users.",
+    "keywords": "Python, motivation, relevant skills, projects, teamwork, users"
+  },
+  {
+    "role": "Java Developer",
+    "type": "Technical",
+    "difficulty": "Easy",
+    "question": "Explain object-oriented design and when you would use it.",
+    "model_answer": "Encapsulation hides internal state, interfaces define behavior, and composition can keep classes focused. I would give each class one clear responsibility and depend on a small interface where behavior needs to vary. I would test observable behavior rather than private implementation details.",
+    "keywords": "Java, OOP, encapsulation, interfaces"
+  },
+  {
+    "role": "Java Developer",
+    "type": "Technical",
+    "difficulty": "Easy",
+    "question": "Walk through a practical Java Developer example where you would apply object-oriented design.",
+    "model_answer": "Encapsulation hides internal state, interfaces define behavior, and composition can keep classes focused. I would give each class one clear responsibility and depend on a small interface where behavior needs to vary. I would test observable behavior rather than private implementation details.",
+    "keywords": "Java, OOP, encapsulation, interfaces"
+  },
+  {
+    "role": "Java Developer",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Explain Java collections and when you would use it.",
+    "model_answer": "Collections differ in ordering, uniqueness, and lookup costs, so the use case should guide the choice. I would use a List for ordered repeated items, a Set for uniqueness, and a Map for keyed lookup. I would check duplicates, ordering requirements, and expected collection size.",
+    "keywords": "Java, collections, List, Map, Set"
+  },
+  {
+    "role": "Java Developer",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Walk through a practical Java Developer example where you would apply Java collections.",
+    "model_answer": "Collections differ in ordering, uniqueness, and lookup costs, so the use case should guide the choice. I would use a List for ordered repeated items, a Set for uniqueness, and a Map for keyed lookup. I would check duplicates, ordering requirements, and expected collection size.",
+    "keywords": "Java, collections, List, Map, Set"
+  },
+  {
+    "role": "Java Developer",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Explain Java exception handling and when you would use it.",
+    "model_answer": "Checked exceptions signal recoverable conditions while unchecked exceptions often indicate programming or contract errors. I would catch exceptions where recovery is possible, preserve the cause, and avoid swallowing failures. I would test both the handled condition and the error response.",
+    "keywords": "Java, exceptions, error handling"
+  },
+  {
+    "role": "Java Developer",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Walk through a practical Java Developer example where you would apply Java exception handling.",
+    "model_answer": "Checked exceptions signal recoverable conditions while unchecked exceptions often indicate programming or contract errors. I would catch exceptions where recovery is possible, preserve the cause, and avoid swallowing failures. I would test both the handled condition and the error response.",
+    "keywords": "Java, exceptions, error handling"
+  },
+  {
+    "role": "Java Developer",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Explain database transactions and when you would use it.",
+    "model_answer": "A transaction groups changes so they commit together or roll back together. I would keep the transaction short, validate inputs before writing, and roll back if one operation fails. I would test successful commits and failures between related writes.",
+    "keywords": "Java, SQL, transactions, rollback"
+  },
+  {
+    "role": "Java Developer",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Walk through a practical Java Developer example where you would apply database transactions.",
+    "model_answer": "A transaction groups changes so they commit together or roll back together. I would keep the transaction short, validate inputs before writing, and roll back if one operation fails. I would test successful commits and failures between related writes.",
+    "keywords": "Java, SQL, transactions, rollback"
+  },
+  {
+    "role": "Java Developer",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Explain HTTP service design and when you would use it.",
+    "model_answer": "A service endpoint should use clear resource paths, suitable methods, and meaningful status codes. I would validate the request, call a focused service method, and return a stable response format. I would test authorization, validation errors, and the expected success response.",
+    "keywords": "Java, REST API, HTTP, validation"
+  },
+  {
+    "role": "Java Developer",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Walk through a practical Java Developer example where you would apply HTTP service design.",
+    "model_answer": "A service endpoint should use clear resource paths, suitable methods, and meaningful status codes. I would validate the request, call a focused service method, and return a stable response format. I would test authorization, validation errors, and the expected success response.",
+    "keywords": "Java, REST API, HTTP, validation"
+  },
+  {
+    "role": "Java Developer",
+    "type": "HR",
+    "difficulty": "Medium",
+    "question": "Tell me about a difficult problem you solved that relates to this role.",
+    "model_answer": "I would briefly explain the situation and goal, describe how I isolated the cause, and show why I chose that solution. I would finish with the outcome and what I would improve next time.",
+    "keywords": "Java, situation, goal, cause, solution, outcome"
+  },
+  {
+    "role": "Java Developer",
+    "type": "HR",
+    "difficulty": "Medium",
+    "question": "How do you handle a disagreement with a teammate about an approach?",
+    "model_answer": "I would first make sure I understand the other person's concern, then compare both approaches against user needs, risks, and evidence. I would agree on a small way to validate the choice and document the decision.",
+    "keywords": "Java, listening, evidence, trade-offs, teamwork, decision"
+  },
+  {
+    "role": "Java Developer",
+    "type": "HR",
+    "difficulty": "Easy",
+    "question": "How do you prioritize when several requests arrive at once?",
+    "model_answer": "I clarify deadlines, impact, dependencies, and effort with the people involved. I make the order visible, communicate what will wait, and revisit it if new information changes the risk.",
+    "keywords": "Java, impact, deadline, dependencies, communication, prioritization"
+  },
+  {
+    "role": "Java Developer",
+    "type": "HR",
+    "difficulty": "Medium",
+    "question": "Tell me about a time you had to learn a new tool or skill.",
+    "model_answer": "I identify the task I need to complete, study the official basics, and build a small example before applying it to real work. I ask for feedback, test the result, and write down what I learned for the team.",
+    "keywords": "Java, learning, practice, feedback, testing, documentation"
+  },
+  {
+    "role": "Java Developer",
+    "type": "HR",
+    "difficulty": "Easy",
+    "question": "Why are you interested in this role?",
+    "model_answer": "I enjoy solving practical problems in this area and can point to projects where I used relevant tools. This role interests me because I can contribute, learn from a team, and keep improving how the work serves its users.",
+    "keywords": "Java, motivation, relevant skills, projects, teamwork, users"
+  },
+  {
+    "role": "Data Analyst",
+    "type": "Technical",
+    "difficulty": "Easy",
+    "question": "Explain handling missing data and when you would use it.",
+    "model_answer": "Missing values can mean different things and should be understood before they are removed or filled. I would measure missingness by field and segment, check the source, and document any imputation rule. I would compare totals before and after cleaning and keep a reproducible transformation.",
+    "keywords": "Data Analysis, Python, data cleaning, missing values"
+  },
+  {
+    "role": "Data Analyst",
+    "type": "Technical",
+    "difficulty": "Easy",
+    "question": "Walk through a practical Data Analyst example where you would apply handling missing data.",
+    "model_answer": "Missing values can mean different things and should be understood before they are removed or filled. I would measure missingness by field and segment, check the source, and document any imputation rule. I would compare totals before and after cleaning and keep a reproducible transformation.",
+    "keywords": "Data Analysis, Python, data cleaning, missing values"
+  },
+  {
+    "role": "Data Analyst",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Explain SQL joins and aggregation and when you would use it.",
+    "model_answer": "A join combines rows through related keys, while grouping and aggregation summarize those rows. I would confirm the key relationship and expected row grain before joining, then aggregate to the question's level. I would compare row counts and spot-check a few records for duplicate multiplication.",
+    "keywords": "SQL, joins, aggregation, Data Analysis"
+  },
+  {
+    "role": "Data Analyst",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Walk through a practical Data Analyst example where you would apply SQL joins and aggregation.",
+    "model_answer": "A join combines rows through related keys, while grouping and aggregation summarize those rows. I would confirm the key relationship and expected row grain before joining, then aggregate to the question's level. I would compare row counts and spot-check a few records for duplicate multiplication.",
+    "keywords": "SQL, joins, aggregation, Data Analysis"
+  },
+  {
+    "role": "Data Analyst",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Explain choosing a useful KPI and when you would use it.",
+    "model_answer": "A KPI should represent a defined outcome and include a numerator, denominator, time window, and owner. I would clarify the decision it supports and write down the exact inclusion rules before charting it. I would validate a few examples with the stakeholder and compare with the source totals.",
+    "keywords": "Data Analysis, Power BI, KPI, Communication"
+  },
+  {
+    "role": "Data Analyst",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Walk through a practical Data Analyst example where you would apply choosing a useful KPI.",
+    "model_answer": "A KPI should represent a defined outcome and include a numerator, denominator, time window, and owner. I would clarify the decision it supports and write down the exact inclusion rules before charting it. I would validate a few examples with the stakeholder and compare with the source totals.",
+    "keywords": "Data Analysis, Power BI, KPI, Communication"
+  },
+  {
+    "role": "Data Analyst",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Explain selecting a visualization and when you would use it.",
+    "model_answer": "A chart should fit the comparison, trend, distribution, or relationship the reader needs to see. I would use lines for time trends, bars for category comparisons, and avoid visual effects that distort scale. I would ask whether the main takeaway is clear without a long explanation.",
+    "keywords": "Data Analysis, Tableau, Power BI, visualization"
+  },
+  {
+    "role": "Data Analyst",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Walk through a practical Data Analyst example where you would apply selecting a visualization.",
+    "model_answer": "A chart should fit the comparison, trend, distribution, or relationship the reader needs to see. I would use lines for time trends, bars for category comparisons, and avoid visual effects that distort scale. I would ask whether the main takeaway is clear without a long explanation.",
+    "keywords": "Data Analysis, Tableau, Power BI, visualization"
+  },
+  {
+    "role": "Data Analyst",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Explain dashboard quality checks and when you would use it.",
+    "model_answer": "A dashboard needs consistent definitions, refreshed data, readable labels, and useful filters. I would test the data source, time range, filters, and totals before sharing it. I would reconcile key figures with a trusted query or report and record refresh time.",
+    "keywords": "Excel, Power BI, Tableau, data validation"
+  },
+  {
+    "role": "Data Analyst",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Walk through a practical Data Analyst example where you would apply dashboard quality checks.",
+    "model_answer": "A dashboard needs consistent definitions, refreshed data, readable labels, and useful filters. I would test the data source, time range, filters, and totals before sharing it. I would reconcile key figures with a trusted query or report and record refresh time.",
+    "keywords": "Excel, Power BI, Tableau, data validation"
+  },
+  {
+    "role": "Data Analyst",
+    "type": "HR",
+    "difficulty": "Medium",
+    "question": "Tell me about a difficult problem you solved that relates to this role.",
+    "model_answer": "I would briefly explain the situation and goal, describe how I isolated the cause, and show why I chose that solution. I would finish with the outcome and what I would improve next time.",
+    "keywords": "Data Analysis, situation, goal, cause, solution, outcome"
+  },
+  {
+    "role": "Data Analyst",
+    "type": "HR",
+    "difficulty": "Medium",
+    "question": "How do you handle a disagreement with a teammate about an approach?",
+    "model_answer": "I would first make sure I understand the other person's concern, then compare both approaches against user needs, risks, and evidence. I would agree on a small way to validate the choice and document the decision.",
+    "keywords": "Data Analysis, listening, evidence, trade-offs, teamwork, decision"
+  },
+  {
+    "role": "Data Analyst",
+    "type": "HR",
+    "difficulty": "Easy",
+    "question": "How do you prioritize when several requests arrive at once?",
+    "model_answer": "I clarify deadlines, impact, dependencies, and effort with the people involved. I make the order visible, communicate what will wait, and revisit it if new information changes the risk.",
+    "keywords": "Data Analysis, impact, deadline, dependencies, communication, prioritization"
+  },
+  {
+    "role": "Data Analyst",
+    "type": "HR",
+    "difficulty": "Medium",
+    "question": "Tell me about a time you had to learn a new tool or skill.",
+    "model_answer": "I identify the task I need to complete, study the official basics, and build a small example before applying it to real work. I ask for feedback, test the result, and write down what I learned for the team.",
+    "keywords": "Data Analysis, learning, practice, feedback, testing, documentation"
+  },
+  {
+    "role": "Data Analyst",
+    "type": "HR",
+    "difficulty": "Easy",
+    "question": "Why are you interested in this role?",
+    "model_answer": "I enjoy solving practical problems in this area and can point to projects where I used relevant tools. This role interests me because I can contribute, learn from a team, and keep improving how the work serves its users.",
+    "keywords": "Data Analysis, motivation, relevant skills, projects, teamwork, users"
+  },
+  {
+    "role": "Software Tester",
+    "type": "Technical",
+    "difficulty": "Easy",
+    "question": "Explain boundary value testing and when you would use it.",
+    "model_answer": "Boundary value analysis checks values just below, at, and just above a limit. For a five-character minimum, I would test four, five, and six characters, plus empty input if allowed. I would connect each case to the stated rule and expected result.",
+    "keywords": "Software Tester, Problem Solving, boundary values, test cases"
+  },
+  {
+    "role": "Software Tester",
+    "type": "Technical",
+    "difficulty": "Easy",
+    "question": "Walk through a practical Software Tester example where you would apply boundary value testing.",
+    "model_answer": "Boundary value analysis checks values just below, at, and just above a limit. For a five-character minimum, I would test four, five, and six characters, plus empty input if allowed. I would connect each case to the stated rule and expected result.",
+    "keywords": "Software Tester, Problem Solving, boundary values, test cases"
+  },
+  {
+    "role": "Software Tester",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Explain reliable Selenium locators and when you would use it.",
+    "model_answer": "Stable locators identify an element by meaning or a deliberate test attribute rather than fragile page position. I would prefer an accessible label or a test ID and wait for the relevant state instead of sleeping for a fixed time. I would run the test repeatedly under normal and slower response conditions.",
+    "keywords": "Selenium, Software Tester, locators, waits"
+  },
+  {
+    "role": "Software Tester",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Walk through a practical Software Tester example where you would apply reliable Selenium locators.",
+    "model_answer": "Stable locators identify an element by meaning or a deliberate test attribute rather than fragile page position. I would prefer an accessible label or a test ID and wait for the relevant state instead of sleeping for a fixed time. I would run the test repeatedly under normal and slower response conditions.",
+    "keywords": "Selenium, Software Tester, locators, waits"
+  },
+  {
+    "role": "Software Tester",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Explain writing a useful defect report and when you would use it.",
+    "model_answer": "A useful report makes the issue reproducible and separates observed behavior from expected behavior. I would include environment, exact steps, test data, evidence, and impact. I would reproduce it once more and check whether another tester can follow the steps.",
+    "keywords": "Software Tester, Communication, defect report, reproduction"
+  },
+  {
+    "role": "Software Tester",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Walk through a practical Software Tester example where you would apply writing a useful defect report.",
+    "model_answer": "A useful report makes the issue reproducible and separates observed behavior from expected behavior. I would include environment, exact steps, test data, evidence, and impact. I would reproduce it once more and check whether another tester can follow the steps.",
+    "keywords": "Software Tester, Communication, defect report, reproduction"
+  },
+  {
+    "role": "Software Tester",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Explain regression test selection and when you would use it.",
+    "model_answer": "Regression tests protect behavior affected by a change and important paths that could break indirectly. I would map the changed code to dependent flows, then run focused and high-risk end-to-end tests. I would include a check for the reported defect and a nearby edge case.",
+    "keywords": "Software Tester, Selenium, regression, risk"
+  },
+  {
+    "role": "Software Tester",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Walk through a practical Software Tester example where you would apply regression test selection.",
+    "model_answer": "Regression tests protect behavior affected by a change and important paths that could break indirectly. I would map the changed code to dependent flows, then run focused and high-risk end-to-end tests. I would include a check for the reported defect and a nearby edge case.",
+    "keywords": "Software Tester, Selenium, regression, risk"
+  },
+  {
+    "role": "Software Tester",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Explain API testing and when you would use it.",
+    "model_answer": "API tests verify request validation, status codes, response fields, and authorization without depending on the UI. I would test a valid request, malformed input, missing authentication, and an unavailable dependency. I would assert both response content and side effects in the database when relevant.",
+    "keywords": "Software Tester, REST API, SQL, API testing"
+  },
+  {
+    "role": "Software Tester",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Walk through a practical Software Tester example where you would apply API testing.",
+    "model_answer": "API tests verify request validation, status codes, response fields, and authorization without depending on the UI. I would test a valid request, malformed input, missing authentication, and an unavailable dependency. I would assert both response content and side effects in the database when relevant.",
+    "keywords": "Software Tester, REST API, SQL, API testing"
+  },
+  {
+    "role": "Software Tester",
+    "type": "HR",
+    "difficulty": "Medium",
+    "question": "Tell me about a difficult problem you solved that relates to this role.",
+    "model_answer": "I would briefly explain the situation and goal, describe how I isolated the cause, and show why I chose that solution. I would finish with the outcome and what I would improve next time.",
+    "keywords": "Software Tester, situation, goal, cause, solution, outcome"
+  },
+  {
+    "role": "Software Tester",
+    "type": "HR",
+    "difficulty": "Medium",
+    "question": "How do you handle a disagreement with a teammate about an approach?",
+    "model_answer": "I would first make sure I understand the other person's concern, then compare both approaches against user needs, risks, and evidence. I would agree on a small way to validate the choice and document the decision.",
+    "keywords": "Software Tester, listening, evidence, trade-offs, teamwork, decision"
+  },
+  {
+    "role": "Software Tester",
+    "type": "HR",
+    "difficulty": "Easy",
+    "question": "How do you prioritize when several requests arrive at once?",
+    "model_answer": "I clarify deadlines, impact, dependencies, and effort with the people involved. I make the order visible, communicate what will wait, and revisit it if new information changes the risk.",
+    "keywords": "Software Tester, impact, deadline, dependencies, communication, prioritization"
+  },
+  {
+    "role": "Software Tester",
+    "type": "HR",
+    "difficulty": "Medium",
+    "question": "Tell me about a time you had to learn a new tool or skill.",
+    "model_answer": "I identify the task I need to complete, study the official basics, and build a small example before applying it to real work. I ask for feedback, test the result, and write down what I learned for the team.",
+    "keywords": "Software Tester, learning, practice, feedback, testing, documentation"
+  },
+  {
+    "role": "Software Tester",
+    "type": "HR",
+    "difficulty": "Easy",
+    "question": "Why are you interested in this role?",
+    "model_answer": "I enjoy solving practical problems in this area and can point to projects where I used relevant tools. This role interests me because I can contribute, learn from a team, and keep improving how the work serves its users.",
+    "keywords": "Software Tester, motivation, relevant skills, projects, teamwork, users"
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "Technical",
+    "difficulty": "Easy",
+    "question": "Explain user research and when you would use it.",
+    "model_answer": "Research should connect observed user behavior to a specific design question and avoid leading prompts. I would recruit people close to the target audience, ask about recent tasks, and record patterns rather than assumptions. I would compare themes across participants and note limitations in the sample.",
+    "keywords": "UI/UX Design, Figma, user research, Communication"
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "Technical",
+    "difficulty": "Easy",
+    "question": "Walk through a practical UI/UX Designer example where you would apply user research.",
+    "model_answer": "Research should connect observed user behavior to a specific design question and avoid leading prompts. I would recruit people close to the target audience, ask about recent tasks, and record patterns rather than assumptions. I would compare themes across participants and note limitations in the sample.",
+    "keywords": "UI/UX Design, Figma, user research, Communication"
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Explain wireframing a task flow and when you would use it.",
+    "model_answer": "A wireframe makes the structure and sequence visible before visual styling is polished. I would map the user's entry point, decisions, errors, and completion state, then prototype the shortest clear flow. I would walk through it with a user and observe where they hesitate.",
+    "keywords": "UI/UX Design, Figma, wireframe, user flow"
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Walk through a practical UI/UX Designer example where you would apply wireframing a task flow.",
+    "model_answer": "A wireframe makes the structure and sequence visible before visual styling is polished. I would map the user's entry point, decisions, errors, and completion state, then prototype the shortest clear flow. I would walk through it with a user and observe where they hesitate.",
+    "keywords": "UI/UX Design, Figma, wireframe, user flow"
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Explain accessible visual design and when you would use it.",
+    "model_answer": "Accessible design considers contrast, readable type, focus state, and meaning that is not conveyed by color alone. I would pair color with labels or icons, define visible focus, and check text contrast. I would review the prototype against accessibility checks and keyboard use.",
+    "keywords": "UI/UX Design, Figma, accessibility, contrast"
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Walk through a practical UI/UX Designer example where you would apply accessible visual design.",
+    "model_answer": "Accessible design considers contrast, readable type, focus state, and meaning that is not conveyed by color alone. I would pair color with labels or icons, define visible focus, and check text contrast. I would review the prototype against accessibility checks and keyboard use.",
+    "keywords": "UI/UX Design, Figma, accessibility, contrast"
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Explain usability testing and when you would use it.",
+    "model_answer": "A usability test observes whether people can complete a task and where the interface creates friction. I would give a realistic task, avoid coaching, and ask the participant to think aloud. I would group recurring issues by severity and revise the prototype.",
+    "keywords": "UI/UX Design, Problem Solving, usability, prototype"
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Walk through a practical UI/UX Designer example where you would apply usability testing.",
+    "model_answer": "A usability test observes whether people can complete a task and where the interface creates friction. I would give a realistic task, avoid coaching, and ask the participant to think aloud. I would group recurring issues by severity and revise the prototype.",
+    "keywords": "UI/UX Design, Problem Solving, usability, prototype"
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Explain developer handoff and when you would use it.",
+    "model_answer": "A good handoff explains states and behavior as well as static appearance. I would provide spacing and component specs, responsive behavior, empty and error states, and interaction notes. I would review an implementation with the developer and resolve differences early.",
+    "keywords": "Figma, UI/UX Design, HTML, CSS"
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Walk through a practical UI/UX Designer example where you would apply developer handoff.",
+    "model_answer": "A good handoff explains states and behavior as well as static appearance. I would provide spacing and component specs, responsive behavior, empty and error states, and interaction notes. I would review an implementation with the developer and resolve differences early.",
+    "keywords": "Figma, UI/UX Design, HTML, CSS"
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "HR",
+    "difficulty": "Medium",
+    "question": "Tell me about a difficult problem you solved that relates to this role.",
+    "model_answer": "I would briefly explain the situation and goal, describe how I isolated the cause, and show why I chose that solution. I would finish with the outcome and what I would improve next time.",
+    "keywords": "UI/UX Design, situation, goal, cause, solution, outcome"
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "HR",
+    "difficulty": "Medium",
+    "question": "How do you handle a disagreement with a teammate about an approach?",
+    "model_answer": "I would first make sure I understand the other person's concern, then compare both approaches against user needs, risks, and evidence. I would agree on a small way to validate the choice and document the decision.",
+    "keywords": "UI/UX Design, listening, evidence, trade-offs, teamwork, decision"
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "HR",
+    "difficulty": "Easy",
+    "question": "How do you prioritize when several requests arrive at once?",
+    "model_answer": "I clarify deadlines, impact, dependencies, and effort with the people involved. I make the order visible, communicate what will wait, and revisit it if new information changes the risk.",
+    "keywords": "UI/UX Design, impact, deadline, dependencies, communication, prioritization"
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "HR",
+    "difficulty": "Medium",
+    "question": "Tell me about a time you had to learn a new tool or skill.",
+    "model_answer": "I identify the task I need to complete, study the official basics, and build a small example before applying it to real work. I ask for feedback, test the result, and write down what I learned for the team.",
+    "keywords": "UI/UX Design, learning, practice, feedback, testing, documentation"
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "HR",
+    "difficulty": "Easy",
+    "question": "Why are you interested in this role?",
+    "model_answer": "I enjoy solving practical problems in this area and can point to projects where I used relevant tools. This role interests me because I can contribute, learn from a team, and keep improving how the work serves its users.",
+    "keywords": "UI/UX Design, motivation, relevant skills, projects, teamwork, users"
+  },
+  {
+    "role": "Database Administrator",
+    "type": "Technical",
+    "difficulty": "Easy",
+    "question": "Explain relational normalization and when you would use it.",
+    "model_answer": "Normalization reduces avoidable duplication by separating entities and linking them with keys. I would identify repeated facts, define stable keys, and split tables where independent facts change separately. I would check that common reads remain clear and that constraints prevent invalid relationships.",
+    "keywords": "SQL, MySQL, normalization, keys"
+  },
+  {
+    "role": "Database Administrator",
+    "type": "Technical",
+    "difficulty": "Easy",
+    "question": "Walk through a practical Database Administrator example where you would apply relational normalization.",
+    "model_answer": "Normalization reduces avoidable duplication by separating entities and linking them with keys. I would identify repeated facts, define stable keys, and split tables where independent facts change separately. I would check that common reads remain clear and that constraints prevent invalid relationships.",
+    "keywords": "SQL, MySQL, normalization, keys"
+  },
+  {
+    "role": "Database Administrator",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Explain index selection and when you would use it.",
+    "model_answer": "An index can speed up selective reads but adds storage and write cost. I would inspect the query predicates and execution plan, then index columns used by frequent selective lookups. I would compare the plan and latency before and after with representative data.",
+    "keywords": "SQL, MySQL, index, query plan"
+  },
+  {
+    "role": "Database Administrator",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Walk through a practical Database Administrator example where you would apply index selection.",
+    "model_answer": "An index can speed up selective reads but adds storage and write cost. I would inspect the query predicates and execution plan, then index columns used by frequent selective lookups. I would compare the plan and latency before and after with representative data.",
+    "keywords": "SQL, MySQL, index, query plan"
+  },
+  {
+    "role": "Database Administrator",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Explain transaction isolation and when you would use it.",
+    "model_answer": "Transactions protect consistency, while isolation controls how concurrent transactions observe one another. I would choose the lowest isolation level that preserves the application's correctness and keep transactions brief. I would reproduce concurrent updates and check for lost updates or unexpected reads.",
+    "keywords": "SQL, PostgreSQL, transactions, isolation"
+  },
+  {
+    "role": "Database Administrator",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Walk through a practical Database Administrator example where you would apply transaction isolation.",
+    "model_answer": "Transactions protect consistency, while isolation controls how concurrent transactions observe one another. I would choose the lowest isolation level that preserves the application's correctness and keep transactions brief. I would reproduce concurrent updates and check for lost updates or unexpected reads.",
+    "keywords": "SQL, PostgreSQL, transactions, isolation"
+  },
+  {
+    "role": "Database Administrator",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Explain backup and restore and when you would use it.",
+    "model_answer": "A backup is useful only if it can be restored within the required recovery time and point. I would schedule verified backups, protect access, and document recovery steps. I would perform a restore drill and record the recovery time and any gaps.",
+    "keywords": "MySQL, PostgreSQL, backup, restore"
+  },
+  {
+    "role": "Database Administrator",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Walk through a practical Database Administrator example where you would apply backup and restore.",
+    "model_answer": "A backup is useful only if it can be restored within the required recovery time and point. I would schedule verified backups, protect access, and document recovery steps. I would perform a restore drill and record the recovery time and any gaps.",
+    "keywords": "MySQL, PostgreSQL, backup, restore"
+  },
+  {
+    "role": "Database Administrator",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Explain database monitoring and when you would use it.",
+    "model_answer": "Monitoring should track availability, slow queries, connection pressure, storage, and replication health. I would set useful thresholds, inspect trends, and correlate database metrics with application changes. I would test alerts and write a runbook for common incidents.",
+    "keywords": "Linux, SQL, monitoring, performance"
+  },
+  {
+    "role": "Database Administrator",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Walk through a practical Database Administrator example where you would apply database monitoring.",
+    "model_answer": "Monitoring should track availability, slow queries, connection pressure, storage, and replication health. I would set useful thresholds, inspect trends, and correlate database metrics with application changes. I would test alerts and write a runbook for common incidents.",
+    "keywords": "Linux, SQL, monitoring, performance"
+  },
+  {
+    "role": "Database Administrator",
+    "type": "HR",
+    "difficulty": "Medium",
+    "question": "Tell me about a difficult problem you solved that relates to this role.",
+    "model_answer": "I would briefly explain the situation and goal, describe how I isolated the cause, and show why I chose that solution. I would finish with the outcome and what I would improve next time.",
+    "keywords": "SQL, situation, goal, cause, solution, outcome"
+  },
+  {
+    "role": "Database Administrator",
+    "type": "HR",
+    "difficulty": "Medium",
+    "question": "How do you handle a disagreement with a teammate about an approach?",
+    "model_answer": "I would first make sure I understand the other person's concern, then compare both approaches against user needs, risks, and evidence. I would agree on a small way to validate the choice and document the decision.",
+    "keywords": "SQL, listening, evidence, trade-offs, teamwork, decision"
+  },
+  {
+    "role": "Database Administrator",
+    "type": "HR",
+    "difficulty": "Easy",
+    "question": "How do you prioritize when several requests arrive at once?",
+    "model_answer": "I clarify deadlines, impact, dependencies, and effort with the people involved. I make the order visible, communicate what will wait, and revisit it if new information changes the risk.",
+    "keywords": "SQL, impact, deadline, dependencies, communication, prioritization"
+  },
+  {
+    "role": "Database Administrator",
+    "type": "HR",
+    "difficulty": "Medium",
+    "question": "Tell me about a time you had to learn a new tool or skill.",
+    "model_answer": "I identify the task I need to complete, study the official basics, and build a small example before applying it to real work. I ask for feedback, test the result, and write down what I learned for the team.",
+    "keywords": "SQL, learning, practice, feedback, testing, documentation"
+  },
+  {
+    "role": "Database Administrator",
+    "type": "HR",
+    "difficulty": "Easy",
+    "question": "Why are you interested in this role?",
+    "model_answer": "I enjoy solving practical problems in this area and can point to projects where I used relevant tools. This role interests me because I can contribute, learn from a team, and keep improving how the work serves its users.",
+    "keywords": "SQL, motivation, relevant skills, projects, teamwork, users"
+  },
+  {
+    "role": "Network Support",
+    "type": "Technical",
+    "difficulty": "Easy",
+    "question": "Explain OSI troubleshooting layers and when you would use it.",
+    "model_answer": "The OSI model helps isolate whether a fault is physical, network, transport, or application-level. I would start with link status and local configuration, then test gateway reachability, DNS, and the target service. I would record each result so the next step follows evidence rather than guesses.",
+    "keywords": "Networking, Problem Solving, OSI, troubleshooting"
+  },
+  {
+    "role": "Network Support",
+    "type": "Technical",
+    "difficulty": "Easy",
+    "question": "Walk through a practical Network Support example where you would apply OSI troubleshooting layers.",
+    "model_answer": "The OSI model helps isolate whether a fault is physical, network, transport, or application-level. I would start with link status and local configuration, then test gateway reachability, DNS, and the target service. I would record each result so the next step follows evidence rather than guesses.",
+    "keywords": "Networking, Problem Solving, OSI, troubleshooting"
+  },
+  {
+    "role": "Network Support",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Explain DNS and DHCP and when you would use it.",
+    "model_answer": "DHCP assigns network configuration, while DNS resolves names to addresses. I would check the assigned IP, gateway, lease, and resolver, then compare name resolution with direct IP reachability. I would use tools such as ipconfig and nslookup and compare with a working device.",
+    "keywords": "Networking, Linux, DNS, DHCP"
+  },
+  {
+    "role": "Network Support",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Walk through a practical Network Support example where you would apply DNS and DHCP.",
+    "model_answer": "DHCP assigns network configuration, while DNS resolves names to addresses. I would check the assigned IP, gateway, lease, and resolver, then compare name resolution with direct IP reachability. I would use tools such as ipconfig and nslookup and compare with a working device.",
+    "keywords": "Networking, Linux, DNS, DHCP"
+  },
+  {
+    "role": "Network Support",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Explain subnet and default gateway and when you would use it.",
+    "model_answer": "A subnet mask identifies which addresses are local, and the default gateway routes traffic beyond that subnet. I would verify address, mask, and gateway together and confirm they fit the intended network. I would test the local gateway and a permitted external destination.",
+    "keywords": "Networking, subnetting, routing, Problem Solving"
+  },
+  {
+    "role": "Network Support",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Walk through a practical Network Support example where you would apply subnet and default gateway.",
+    "model_answer": "A subnet mask identifies which addresses are local, and the default gateway routes traffic beyond that subnet. I would verify address, mask, and gateway together and confirm they fit the intended network. I would test the local gateway and a permitted external destination.",
+    "keywords": "Networking, subnetting, routing, Problem Solving"
+  },
+  {
+    "role": "Network Support",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Explain network diagnostic tools and when you would use it.",
+    "model_answer": "Ping tests reachability, traceroute shows the path, and connection tools can test a specific port. I would choose a tool based on whether the question is reachability, path, name resolution, or service access. I would compare results from the affected host and a known-good host.",
+    "keywords": "Networking, Linux, ping, traceroute"
+  },
+  {
+    "role": "Network Support",
+    "type": "Technical",
+    "difficulty": "Medium",
+    "question": "Walk through a practical Network Support example where you would apply network diagnostic tools.",
+    "model_answer": "Ping tests reachability, traceroute shows the path, and connection tools can test a specific port. I would choose a tool based on whether the question is reachability, path, name resolution, or service access. I would compare results from the affected host and a known-good host.",
+    "keywords": "Networking, Linux, ping, traceroute"
+  },
+  {
+    "role": "Network Support",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Explain firewall and VPN access and when you would use it.",
+    "model_answer": "A firewall permits or blocks traffic by policy, and a VPN creates a protected path to a private network. I would confirm the destination, protocol, port, VPN state, and user authorization before changing a rule. I would test the narrowest required connection and document the approved change.",
+    "keywords": "Networking, AWS, firewall, VPN"
+  },
+  {
+    "role": "Network Support",
+    "type": "Technical",
+    "difficulty": "Hard",
+    "question": "Walk through a practical Network Support example where you would apply firewall and VPN access.",
+    "model_answer": "A firewall permits or blocks traffic by policy, and a VPN creates a protected path to a private network. I would confirm the destination, protocol, port, VPN state, and user authorization before changing a rule. I would test the narrowest required connection and document the approved change.",
+    "keywords": "Networking, AWS, firewall, VPN"
+  },
+  {
+    "role": "Network Support",
+    "type": "HR",
+    "difficulty": "Medium",
+    "question": "Tell me about a difficult problem you solved that relates to this role.",
+    "model_answer": "I would briefly explain the situation and goal, describe how I isolated the cause, and show why I chose that solution. I would finish with the outcome and what I would improve next time.",
+    "keywords": "Networking, situation, goal, cause, solution, outcome"
+  },
+  {
+    "role": "Network Support",
+    "type": "HR",
+    "difficulty": "Medium",
+    "question": "How do you handle a disagreement with a teammate about an approach?",
+    "model_answer": "I would first make sure I understand the other person's concern, then compare both approaches against user needs, risks, and evidence. I would agree on a small way to validate the choice and document the decision.",
+    "keywords": "Networking, listening, evidence, trade-offs, teamwork, decision"
+  },
+  {
+    "role": "Network Support",
+    "type": "HR",
+    "difficulty": "Easy",
+    "question": "How do you prioritize when several requests arrive at once?",
+    "model_answer": "I clarify deadlines, impact, dependencies, and effort with the people involved. I make the order visible, communicate what will wait, and revisit it if new information changes the risk.",
+    "keywords": "Networking, impact, deadline, dependencies, communication, prioritization"
+  },
+  {
+    "role": "Network Support",
+    "type": "HR",
+    "difficulty": "Medium",
+    "question": "Tell me about a time you had to learn a new tool or skill.",
+    "model_answer": "I identify the task I need to complete, study the official basics, and build a small example before applying it to real work. I ask for feedback, test the result, and write down what I learned for the team.",
+    "keywords": "Networking, learning, practice, feedback, testing, documentation"
+  },
+  {
+    "role": "Network Support",
+    "type": "HR",
+    "difficulty": "Easy",
+    "question": "Why are you interested in this role?",
+    "model_answer": "I enjoy solving practical problems in this area and can point to projects where I used relevant tools. This role interests me because I can contribute, learn from a team, and keep improving how the work serves its users.",
+    "keywords": "Networking, motivation, relevant skills, projects, teamwork, users"
+  }
+]

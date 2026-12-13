@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block title %}AI practice questions · Smart Job Seekers{% endblock %}
+{% block content %}
+<section class="report-head">
+  <div class="eyebrow">AI GENERATED · TEMPORARY</div>
+  <h1>{{ role }} practice questions</h1>
+  <p class="muted">These questions are generated on request and are not saved in your account or the shared question bank.</p>
+</section>
+<section class="job-list">
+  {% for item in questions %}
+  <article class="question-card">
+    <div class="question-card-heading"><span class="question-type {{ item.type|lower }}">{{ item.type }}</span><span class="difficulty">{{ item.difficulty }}</span>{% if item.focus %}<span class="skill-prompt">Focus: {{ item.focus }}</span>{% endif %}</div>
+    <h3>{{ item.question }}</h3>
+    <details><summary>Practice this question</summary><form method="post" action="{{ url_for('interview.practice_generated') }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="role" value="{{ role }}"><input type="hidden" name="question" value="{{ item.question }}"><input type="hidden" name="model_answer" value="{{ item.model_answer }}"><input type="hidden" name="keywords" value="{{ item.keywords }}"><label>Your answer<textarea name="answer" rows="5" minlength="20" maxlength="8000" required></textarea></label><p class="muted">Submitting sends your answer and this generated question to AI Credits. They are not saved in this app; the provider may retain prompts under its data policy.</p><button class="button small-button">Get AI coaching</button></form></details>
+  </article>
+  {% endfor %}
+</section>
+<a class="button" href="{{ url_for('interview.index', role=role) }}">Back to question bank <span>→</span></a>
+{% endblock %}

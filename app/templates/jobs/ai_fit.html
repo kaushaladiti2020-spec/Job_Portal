@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block title %}AI role fit · {{ job.title }}{% endblock %}
+{% block content %}
+<section class="report-head">
+  <div class="eyebrow">AI ROLE-FIT EXPLANATION · NOT SAVED</div>
+  <h1>{{ job.title }}</h1>
+  <p class="muted">{{ job.company }} · {{ job.location }}</p>
+  <p>{{ feedback.summary }}</p>
+</section>
+<section class="report-grid">
+  <article class="report-panel"><h2>Matching evidence</h2>{% if feedback.matching_evidence %}<ul>{% for item in feedback.matching_evidence %}<li>{{ item }}</li>{% endfor %}</ul>{% else %}<p class="muted">No specific evidence was returned.</p>{% endif %}</article>
+  <article class="report-panel"><h2>Gaps to consider</h2>{% if feedback.gaps %}<ul>{% for item in feedback.gaps %}<li>{{ item }}</li>{% endfor %}</ul>{% else %}<p class="muted">No specific gaps were identified from the supplied text.</p>{% endif %}</article>
+  <article class="report-panel"><h2>Possible next steps</h2>{% if feedback.next_steps %}<ul>{% for item in feedback.next_steps %}<li>{{ item }}</li>{% endfor %}</ul>{% endif %}</article>
+</section>
+<p class="muted">AI feedback can be imperfect. It does not change the app’s qualification filters or match score.</p>
+<a class="button" href="{{ url_for('jobs.detail', job_id=job.id) }}">Back to role <span>→</span></a>
+{% endblock %}

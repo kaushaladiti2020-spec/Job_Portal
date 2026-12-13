@@ -1,0 +1,830 @@
+[
+  {
+    "title": "Web Developer",
+    "company": "Northstar Labs",
+    "location": "Bengaluru",
+    "description": "Build responsive web experiences, connect REST endpoints, and review changes with a small product team. The team is improving an internal operations portal used by customer-facing staff. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Any qualification",
+    "minimum_experience": 0,
+    "skills": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "React"
+    ]
+  },
+  {
+    "title": "Web Developer",
+    "company": "Cedar Systems",
+    "location": "Chennai",
+    "description": "Build responsive web experiences, connect REST endpoints, and review changes with a small product team. The group is building a new reporting workflow for a growing education platform. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Diploma",
+    "minimum_experience": 0,
+    "skills": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "React",
+      "Node.js"
+    ]
+  },
+  {
+    "title": "Web Developer",
+    "company": "Brightpath Digital",
+    "location": "Hyderabad",
+    "description": "Build responsive web experiences, connect REST endpoints, and review changes with a small product team. The product helps small businesses manage daily orders and customer requests. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 1,
+    "skills": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "React",
+      "Node.js",
+      "Git"
+    ]
+  },
+  {
+    "title": "Web Developer",
+    "company": "Orbit Works",
+    "location": "Pune",
+    "description": "Build responsive web experiences, connect REST endpoints, and review changes with a small product team. The team is modernizing a set of tools used by analysts across several departments. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 1,
+    "skills": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "React"
+    ]
+  },
+  {
+    "title": "Web Developer",
+    "company": "Fieldnote Technologies",
+    "location": "Remote",
+    "description": "Build responsive web experiences, connect REST endpoints, and review changes with a small product team. The role supports a recently launched service with a focus on stability and usability. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 2,
+    "skills": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "React",
+      "Node.js"
+    ]
+  },
+  {
+    "title": "Web Developer",
+    "company": "Riverbend Software",
+    "location": "Mumbai",
+    "description": "Build responsive web experiences, connect REST endpoints, and review changes with a small product team. The project is a sample early-career opening on a cross-functional product team. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Master's degree",
+    "minimum_experience": 3,
+    "skills": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "React",
+      "Node.js",
+      "Git"
+    ]
+  },
+  {
+    "title": "Web Developer",
+    "company": "Juniper Stack",
+    "location": "Delhi",
+    "description": "Build responsive web experiences, connect REST endpoints, and review changes with a small product team. The group is extending an existing application while documenting processes for its next release. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 4,
+    "skills": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "React"
+    ]
+  },
+  {
+    "title": "Python Developer",
+    "company": "Northstar Labs",
+    "location": "Bengaluru",
+    "description": "Create Python services, improve API reliability, and write clear tests for data-backed features. The team is improving an internal operations portal used by customer-facing staff. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Any qualification",
+    "minimum_experience": 0,
+    "skills": [
+      "Python",
+      "Flask",
+      "SQL",
+      "Git"
+    ]
+  },
+  {
+    "title": "Python Developer",
+    "company": "Cedar Systems",
+    "location": "Chennai",
+    "description": "Create Python services, improve API reliability, and write clear tests for data-backed features. The group is building a new reporting workflow for a growing education platform. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Diploma",
+    "minimum_experience": 0,
+    "skills": [
+      "Python",
+      "Flask",
+      "SQL",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "title": "Python Developer",
+    "company": "Brightpath Digital",
+    "location": "Hyderabad",
+    "description": "Create Python services, improve API reliability, and write clear tests for data-backed features. The product helps small businesses manage daily orders and customer requests. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 1,
+    "skills": [
+      "Python",
+      "Flask",
+      "SQL",
+      "Git",
+      "REST API",
+      "Docker"
+    ]
+  },
+  {
+    "title": "Python Developer",
+    "company": "Orbit Works",
+    "location": "Pune",
+    "description": "Create Python services, improve API reliability, and write clear tests for data-backed features. The team is modernizing a set of tools used by analysts across several departments. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 1,
+    "skills": [
+      "Python",
+      "Flask",
+      "SQL",
+      "Git"
+    ]
+  },
+  {
+    "title": "Python Developer",
+    "company": "Fieldnote Technologies",
+    "location": "Remote",
+    "description": "Create Python services, improve API reliability, and write clear tests for data-backed features. The role supports a recently launched service with a focus on stability and usability. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 2,
+    "skills": [
+      "Python",
+      "Flask",
+      "SQL",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "title": "Python Developer",
+    "company": "Riverbend Software",
+    "location": "Mumbai",
+    "description": "Create Python services, improve API reliability, and write clear tests for data-backed features. The project is a sample early-career opening on a cross-functional product team. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Master's degree",
+    "minimum_experience": 3,
+    "skills": [
+      "Python",
+      "Flask",
+      "SQL",
+      "Git",
+      "REST API",
+      "Docker"
+    ]
+  },
+  {
+    "title": "Python Developer",
+    "company": "Juniper Stack",
+    "location": "Delhi",
+    "description": "Create Python services, improve API reliability, and write clear tests for data-backed features. The group is extending an existing application while documenting processes for its next release. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 4,
+    "skills": [
+      "Python",
+      "Flask",
+      "SQL",
+      "Git"
+    ]
+  },
+  {
+    "title": "Java Developer",
+    "company": "Northstar Labs",
+    "location": "Bengaluru",
+    "description": "Maintain Java applications, implement service endpoints, and improve database-backed workflows. The team is improving an internal operations portal used by customer-facing staff. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Any qualification",
+    "minimum_experience": 0,
+    "skills": [
+      "Java",
+      "SQL",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "title": "Java Developer",
+    "company": "Cedar Systems",
+    "location": "Chennai",
+    "description": "Maintain Java applications, implement service endpoints, and improve database-backed workflows. The group is building a new reporting workflow for a growing education platform. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Diploma",
+    "minimum_experience": 0,
+    "skills": [
+      "Java",
+      "SQL",
+      "Git",
+      "REST API",
+      "Docker"
+    ]
+  },
+  {
+    "title": "Java Developer",
+    "company": "Brightpath Digital",
+    "location": "Hyderabad",
+    "description": "Maintain Java applications, implement service endpoints, and improve database-backed workflows. The product helps small businesses manage daily orders and customer requests. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 1,
+    "skills": [
+      "Java",
+      "SQL",
+      "Git",
+      "REST API",
+      "Docker"
+    ]
+  },
+  {
+    "title": "Java Developer",
+    "company": "Orbit Works",
+    "location": "Pune",
+    "description": "Maintain Java applications, implement service endpoints, and improve database-backed workflows. The team is modernizing a set of tools used by analysts across several departments. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 1,
+    "skills": [
+      "Java",
+      "SQL",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "title": "Java Developer",
+    "company": "Fieldnote Technologies",
+    "location": "Remote",
+    "description": "Maintain Java applications, implement service endpoints, and improve database-backed workflows. The role supports a recently launched service with a focus on stability and usability. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 2,
+    "skills": [
+      "Java",
+      "SQL",
+      "Git",
+      "REST API",
+      "Docker"
+    ]
+  },
+  {
+    "title": "Java Developer",
+    "company": "Riverbend Software",
+    "location": "Mumbai",
+    "description": "Maintain Java applications, implement service endpoints, and improve database-backed workflows. The project is a sample early-career opening on a cross-functional product team. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Master's degree",
+    "minimum_experience": 3,
+    "skills": [
+      "Java",
+      "SQL",
+      "Git",
+      "REST API",
+      "Docker"
+    ]
+  },
+  {
+    "title": "Java Developer",
+    "company": "Juniper Stack",
+    "location": "Delhi",
+    "description": "Maintain Java applications, implement service endpoints, and improve database-backed workflows. The group is extending an existing application while documenting processes for its next release. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 4,
+    "skills": [
+      "Java",
+      "SQL",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "title": "Data Analyst",
+    "company": "Northstar Labs",
+    "location": "Bengaluru",
+    "description": "Prepare reliable datasets, explain trends, and create useful reports for business teams. The team is improving an internal operations portal used by customer-facing staff. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Any qualification",
+    "minimum_experience": 0,
+    "skills": [
+      "Python",
+      "SQL",
+      "Excel",
+      "Power BI"
+    ]
+  },
+  {
+    "title": "Data Analyst",
+    "company": "Cedar Systems",
+    "location": "Chennai",
+    "description": "Prepare reliable datasets, explain trends, and create useful reports for business teams. The group is building a new reporting workflow for a growing education platform. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Diploma",
+    "minimum_experience": 0,
+    "skills": [
+      "Python",
+      "SQL",
+      "Excel",
+      "Power BI",
+      "Data Analysis"
+    ]
+  },
+  {
+    "title": "Data Analyst",
+    "company": "Brightpath Digital",
+    "location": "Hyderabad",
+    "description": "Prepare reliable datasets, explain trends, and create useful reports for business teams. The product helps small businesses manage daily orders and customer requests. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 1,
+    "skills": [
+      "Python",
+      "SQL",
+      "Excel",
+      "Power BI",
+      "Data Analysis",
+      "Tableau"
+    ]
+  },
+  {
+    "title": "Data Analyst",
+    "company": "Orbit Works",
+    "location": "Pune",
+    "description": "Prepare reliable datasets, explain trends, and create useful reports for business teams. The team is modernizing a set of tools used by analysts across several departments. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 1,
+    "skills": [
+      "Python",
+      "SQL",
+      "Excel",
+      "Power BI"
+    ]
+  },
+  {
+    "title": "Data Analyst",
+    "company": "Fieldnote Technologies",
+    "location": "Remote",
+    "description": "Prepare reliable datasets, explain trends, and create useful reports for business teams. The role supports a recently launched service with a focus on stability and usability. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 2,
+    "skills": [
+      "Python",
+      "SQL",
+      "Excel",
+      "Power BI",
+      "Data Analysis"
+    ]
+  },
+  {
+    "title": "Data Analyst",
+    "company": "Riverbend Software",
+    "location": "Mumbai",
+    "description": "Prepare reliable datasets, explain trends, and create useful reports for business teams. The project is a sample early-career opening on a cross-functional product team. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Master's degree",
+    "minimum_experience": 3,
+    "skills": [
+      "Python",
+      "SQL",
+      "Excel",
+      "Power BI",
+      "Data Analysis",
+      "Tableau"
+    ]
+  },
+  {
+    "title": "Data Analyst",
+    "company": "Juniper Stack",
+    "location": "Delhi",
+    "description": "Prepare reliable datasets, explain trends, and create useful reports for business teams. The group is extending an existing application while documenting processes for its next release. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 4,
+    "skills": [
+      "Python",
+      "SQL",
+      "Excel",
+      "Power BI"
+    ]
+  },
+  {
+    "title": "Software Tester",
+    "company": "Northstar Labs",
+    "location": "Bengaluru",
+    "description": "Plan test coverage, automate repeatable checks, and work with developers to diagnose defects. The team is improving an internal operations portal used by customer-facing staff. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Any qualification",
+    "minimum_experience": 0,
+    "skills": [
+      "Selenium",
+      "Pytest",
+      "SQL",
+      "Git"
+    ]
+  },
+  {
+    "title": "Software Tester",
+    "company": "Cedar Systems",
+    "location": "Chennai",
+    "description": "Plan test coverage, automate repeatable checks, and work with developers to diagnose defects. The group is building a new reporting workflow for a growing education platform. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Diploma",
+    "minimum_experience": 0,
+    "skills": [
+      "Selenium",
+      "Pytest",
+      "SQL",
+      "Git",
+      "Java"
+    ]
+  },
+  {
+    "title": "Software Tester",
+    "company": "Brightpath Digital",
+    "location": "Hyderabad",
+    "description": "Plan test coverage, automate repeatable checks, and work with developers to diagnose defects. The product helps small businesses manage daily orders and customer requests. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 1,
+    "skills": [
+      "Selenium",
+      "Pytest",
+      "SQL",
+      "Git",
+      "Java",
+      "Problem Solving"
+    ]
+  },
+  {
+    "title": "Software Tester",
+    "company": "Orbit Works",
+    "location": "Pune",
+    "description": "Plan test coverage, automate repeatable checks, and work with developers to diagnose defects. The team is modernizing a set of tools used by analysts across several departments. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 1,
+    "skills": [
+      "Selenium",
+      "Pytest",
+      "SQL",
+      "Git"
+    ]
+  },
+  {
+    "title": "Software Tester",
+    "company": "Fieldnote Technologies",
+    "location": "Remote",
+    "description": "Plan test coverage, automate repeatable checks, and work with developers to diagnose defects. The role supports a recently launched service with a focus on stability and usability. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 2,
+    "skills": [
+      "Selenium",
+      "Pytest",
+      "SQL",
+      "Git",
+      "Java"
+    ]
+  },
+  {
+    "title": "Software Tester",
+    "company": "Riverbend Software",
+    "location": "Mumbai",
+    "description": "Plan test coverage, automate repeatable checks, and work with developers to diagnose defects. The project is a sample early-career opening on a cross-functional product team. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Master's degree",
+    "minimum_experience": 3,
+    "skills": [
+      "Selenium",
+      "Pytest",
+      "SQL",
+      "Git",
+      "Java",
+      "Problem Solving"
+    ]
+  },
+  {
+    "title": "Software Tester",
+    "company": "Juniper Stack",
+    "location": "Delhi",
+    "description": "Plan test coverage, automate repeatable checks, and work with developers to diagnose defects. The group is extending an existing application while documenting processes for its next release. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 4,
+    "skills": [
+      "Selenium",
+      "Pytest",
+      "SQL",
+      "Git"
+    ]
+  },
+  {
+    "title": "UI/UX Designer",
+    "company": "Northstar Labs",
+    "location": "Bengaluru",
+    "description": "Research user needs, prototype accessible flows, and collaborate with developers on polished interfaces. The team is improving an internal operations portal used by customer-facing staff. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Any qualification",
+    "minimum_experience": 0,
+    "skills": [
+      "Figma",
+      "UI/UX Design",
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "title": "UI/UX Designer",
+    "company": "Cedar Systems",
+    "location": "Chennai",
+    "description": "Research user needs, prototype accessible flows, and collaborate with developers on polished interfaces. The group is building a new reporting workflow for a growing education platform. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Diploma",
+    "minimum_experience": 0,
+    "skills": [
+      "Figma",
+      "UI/UX Design",
+      "Communication",
+      "Problem Solving",
+      "HTML"
+    ]
+  },
+  {
+    "title": "UI/UX Designer",
+    "company": "Brightpath Digital",
+    "location": "Hyderabad",
+    "description": "Research user needs, prototype accessible flows, and collaborate with developers on polished interfaces. The product helps small businesses manage daily orders and customer requests. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 1,
+    "skills": [
+      "Figma",
+      "UI/UX Design",
+      "Communication",
+      "Problem Solving",
+      "HTML",
+      "CSS"
+    ]
+  },
+  {
+    "title": "UI/UX Designer",
+    "company": "Orbit Works",
+    "location": "Pune",
+    "description": "Research user needs, prototype accessible flows, and collaborate with developers on polished interfaces. The team is modernizing a set of tools used by analysts across several departments. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 1,
+    "skills": [
+      "Figma",
+      "UI/UX Design",
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "title": "UI/UX Designer",
+    "company": "Fieldnote Technologies",
+    "location": "Remote",
+    "description": "Research user needs, prototype accessible flows, and collaborate with developers on polished interfaces. The role supports a recently launched service with a focus on stability and usability. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 2,
+    "skills": [
+      "Figma",
+      "UI/UX Design",
+      "Communication",
+      "Problem Solving",
+      "HTML"
+    ]
+  },
+  {
+    "title": "UI/UX Designer",
+    "company": "Riverbend Software",
+    "location": "Mumbai",
+    "description": "Research user needs, prototype accessible flows, and collaborate with developers on polished interfaces. The project is a sample early-career opening on a cross-functional product team. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Master's degree",
+    "minimum_experience": 3,
+    "skills": [
+      "Figma",
+      "UI/UX Design",
+      "Communication",
+      "Problem Solving",
+      "HTML",
+      "CSS"
+    ]
+  },
+  {
+    "title": "UI/UX Designer",
+    "company": "Juniper Stack",
+    "location": "Delhi",
+    "description": "Research user needs, prototype accessible flows, and collaborate with developers on polished interfaces. The group is extending an existing application while documenting processes for its next release. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 4,
+    "skills": [
+      "Figma",
+      "UI/UX Design",
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "title": "Database Administrator",
+    "company": "Northstar Labs",
+    "location": "Bengaluru",
+    "description": "Monitor relational databases, tune queries, and improve backup and access routines. The team is improving an internal operations portal used by customer-facing staff. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Any qualification",
+    "minimum_experience": 0,
+    "skills": [
+      "SQL",
+      "MySQL",
+      "PostgreSQL",
+      "Linux"
+    ]
+  },
+  {
+    "title": "Database Administrator",
+    "company": "Cedar Systems",
+    "location": "Chennai",
+    "description": "Monitor relational databases, tune queries, and improve backup and access routines. The group is building a new reporting workflow for a growing education platform. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Diploma",
+    "minimum_experience": 0,
+    "skills": [
+      "SQL",
+      "MySQL",
+      "PostgreSQL",
+      "Linux",
+      "Python"
+    ]
+  },
+  {
+    "title": "Database Administrator",
+    "company": "Brightpath Digital",
+    "location": "Hyderabad",
+    "description": "Monitor relational databases, tune queries, and improve backup and access routines. The product helps small businesses manage daily orders and customer requests. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 1,
+    "skills": [
+      "SQL",
+      "MySQL",
+      "PostgreSQL",
+      "Linux",
+      "Python",
+      "Problem Solving"
+    ]
+  },
+  {
+    "title": "Database Administrator",
+    "company": "Orbit Works",
+    "location": "Pune",
+    "description": "Monitor relational databases, tune queries, and improve backup and access routines. The team is modernizing a set of tools used by analysts across several departments. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 1,
+    "skills": [
+      "SQL",
+      "MySQL",
+      "PostgreSQL",
+      "Linux"
+    ]
+  },
+  {
+    "title": "Database Administrator",
+    "company": "Fieldnote Technologies",
+    "location": "Remote",
+    "description": "Monitor relational databases, tune queries, and improve backup and access routines. The role supports a recently launched service with a focus on stability and usability. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 2,
+    "skills": [
+      "SQL",
+      "MySQL",
+      "PostgreSQL",
+      "Linux",
+      "Python"
+    ]
+  },
+  {
+    "title": "Database Administrator",
+    "company": "Riverbend Software",
+    "location": "Mumbai",
+    "description": "Monitor relational databases, tune queries, and improve backup and access routines. The project is a sample early-career opening on a cross-functional product team. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Master's degree",
+    "minimum_experience": 3,
+    "skills": [
+      "SQL",
+      "MySQL",
+      "PostgreSQL",
+      "Linux",
+      "Python",
+      "Problem Solving"
+    ]
+  },
+  {
+    "title": "Database Administrator",
+    "company": "Juniper Stack",
+    "location": "Delhi",
+    "description": "Monitor relational databases, tune queries, and improve backup and access routines. The group is extending an existing application while documenting processes for its next release. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 4,
+    "skills": [
+      "SQL",
+      "MySQL",
+      "PostgreSQL",
+      "Linux"
+    ]
+  },
+  {
+    "title": "Network Support",
+    "company": "Northstar Labs",
+    "location": "Bengaluru",
+    "description": "Resolve network and endpoint issues, document fixes, and support secure cloud-connected systems. The team is improving an internal operations portal used by customer-facing staff. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Any qualification",
+    "minimum_experience": 0,
+    "skills": [
+      "Networking",
+      "Linux",
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "title": "Network Support",
+    "company": "Cedar Systems",
+    "location": "Chennai",
+    "description": "Resolve network and endpoint issues, document fixes, and support secure cloud-connected systems. The group is building a new reporting workflow for a growing education platform. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Diploma",
+    "minimum_experience": 0,
+    "skills": [
+      "Networking",
+      "Linux",
+      "Communication",
+      "Problem Solving",
+      "AWS"
+    ]
+  },
+  {
+    "title": "Network Support",
+    "company": "Brightpath Digital",
+    "location": "Hyderabad",
+    "description": "Resolve network and endpoint issues, document fixes, and support secure cloud-connected systems. The product helps small businesses manage daily orders and customer requests. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 1,
+    "skills": [
+      "Networking",
+      "Linux",
+      "Communication",
+      "Problem Solving",
+      "AWS"
+    ]
+  },
+  {
+    "title": "Network Support",
+    "company": "Orbit Works",
+    "location": "Pune",
+    "description": "Resolve network and endpoint issues, document fixes, and support secure cloud-connected systems. The team is modernizing a set of tools used by analysts across several departments. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 1,
+    "skills": [
+      "Networking",
+      "Linux",
+      "Communication",
+      "Problem Solving"
+    ]
+  },
+  {
+    "title": "Network Support",
+    "company": "Fieldnote Technologies",
+    "location": "Remote",
+    "description": "Resolve network and endpoint issues, document fixes, and support secure cloud-connected systems. The role supports a recently launched service with a focus on stability and usability. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 2,
+    "skills": [
+      "Networking",
+      "Linux",
+      "Communication",
+      "Problem Solving",
+      "AWS"
+    ]
+  },
+  {
+    "title": "Network Support",
+    "company": "Riverbend Software",
+    "location": "Mumbai",
+    "description": "Resolve network and endpoint issues, document fixes, and support secure cloud-connected systems. The project is a sample early-career opening on a cross-functional product team. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Master's degree",
+    "minimum_experience": 3,
+    "skills": [
+      "Networking",
+      "Linux",
+      "Communication",
+      "Problem Solving",
+      "AWS"
+    ]
+  },
+  {
+    "title": "Network Support",
+    "company": "Juniper Stack",
+    "location": "Delhi",
+    "description": "Resolve network and endpoint issues, document fixes, and support secure cloud-connected systems. The group is extending an existing application while documenting processes for its next release. Responsibilities include collaborating on implementation, documenting decisions, and sharing progress with the team. This is illustrative sample data for the SMART JOB SEEKERS project, not a live vacancy.",
+    "minimum_qualification": "Bachelor's degree",
+    "minimum_experience": 4,
+    "skills": [
+      "Networking",
+      "Linux",
+      "Communication",
+      "Problem Solving"
+    ]
+  }
+]
